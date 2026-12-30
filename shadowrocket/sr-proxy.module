@@ -932,10 +932,13 @@ DOMAIN-SUFFIX,adpl.org.hk,PROXY
 DOMAIN-SUFFIX,adporn.cc,PROXY
 DOMAIN-SUFFIX,adpornu.xyz,PROXY
 DOMAIN-SUFFIX,ads-api.duolingo.com,PROXY
+DOMAIN-SUFFIX,ads-api.tiktok.com,PROXY
 DOMAIN-SUFFIX,ads-pixiv.net,PROXY
+DOMAIN-SUFFIX,ads-sg.tiktok.com,PROXY
 DOMAIN-SUFFIX,ads-twitter.com,PROXY
 DOMAIN-SUFFIX,ads-twitter.com,PROXY
 DOMAIN-SUFFIX,ads.sber.ru,PROXY
+DOMAIN-SUFFIX,ads.tiktok.com,PROXY
 DOMAIN-SUFFIX,ads.viqeo.tv,PROXY
 DOMAIN-SUFFIX,ads.yahoo.com,PROXY
 DOMAIN-SUFFIX,ads.yandex.ru,PROXY
@@ -1749,6 +1752,7 @@ DOMAIN-SUFFIX,analscreen.com,PROXY
 DOMAIN-SUFFIX,analtime.org,PROXY
 DOMAIN-SUFFIX,analvids.com,PROXY
 DOMAIN-SUFFIX,analytics-alv.google.com,PROXY
+DOMAIN-SUFFIX,analytics-sg.tiktok.com,PROXY
 DOMAIN-SUFFIX,analytics.cloud.unity3d.com,PROXY
 DOMAIN-SUFFIX,analytics.facebook.com,PROXY
 DOMAIN-SUFFIX,analytics.tiktok.com,PROXY
@@ -2260,6 +2264,7 @@ DOMAIN-SUFFIX,applexpo.net,PROXY
 DOMAIN-SUFFIX,applezh.com,PROXY
 DOMAIN-SUFFIX,applf.com,PROXY
 DOMAIN-SUFFIX,applfe.com,PROXY
+DOMAIN-SUFFIX,applicationinsights.azure.com,PROXY
 DOMAIN-SUFFIX,applicationinsights.io,PROXY
 DOMAIN-SUFFIX,applicationinsights.net,PROXY
 DOMAIN-SUFFIX,applle.com,PROXY
@@ -12469,7 +12474,6 @@ DOMAIN-SUFFIX,imtagram.com,PROXY
 DOMAIN-SUFFIX,imtintl.com,PROXY
 DOMAIN-SUFFIX,imzog.com,PROXY
 DOMAIN-SUFFIX,in-bank.ru,PROXY
-DOMAIN-SUFFIX,in.applicationinsights.azure.com,PROXY
 DOMAIN-SUFFIX,inaporn.com,PROXY
 DOMAIN-SUFFIX,inasian.club,PROXY
 DOMAIN-SUFFIX,inbox.ru,PROXY
@@ -12632,6 +12636,7 @@ DOMAIN-SUFFIX,instgram.com,PROXY
 DOMAIN-SUFFIX,institut-tibetain.org,PROXY
 DOMAIN-SUFFIX,instituteofwar.org,PROXY
 DOMAIN-SUFFIX,insuyo.xyz,PROXY
+DOMAIN-SUFFIX,int-azure-api.net,PROXY
 DOMAIN-SUFFIX,intagram.com,PROXY
 DOMAIN-SUFFIX,intagrm.com,PROXY
 DOMAIN-SUFFIX,intc.com,PROXY
@@ -16501,6 +16506,7 @@ DOMAIN-SUFFIX,namethatporn.com,PROXY
 DOMAIN-SUFFIX,namethatpornad.com,PROXY
 DOMAIN-SUFFIX,namu.wiki,PROXY
 DOMAIN-SUFFIX,nan-net.com,PROXY
+DOMAIN-SUFFIX,nano.org,PROXY
 DOMAIN-SUFFIX,nanopool.org,PROXY
 DOMAIN-SUFFIX,nantobank.co.jp,PROXY
 DOMAIN-SUFFIX,nanyang.com,PROXY
@@ -19803,6 +19809,7 @@ DOMAIN-SUFFIX,regex101.com,PROXY
 DOMAIN-SUFFIX,regiongold.com,PROXY
 DOMAIN-SUFFIX,registerhulu.com,PROXY
 DOMAIN-SUFFIX,registeridm.com,PROXY
+DOMAIN-SUFFIX,regprivate.ru,PROXY
 DOMAIN-SUFFIX,reiporno.com,PROXY
 DOMAIN-SUFFIX,relap.mail.ru,PROXY
 DOMAIN-SUFFIX,relateiq.com,PROXY
@@ -21707,6 +21714,7 @@ DOMAIN-SUFFIX,starlink.com,PROXY
 DOMAIN-SUFFIX,starott.com,PROXY
 DOMAIN-SUFFIX,starp2p.com,PROXY
 DOMAIN-SUFFIX,starplus.com,PROXY
+DOMAIN-SUFFIX,starrails.com,PROXY
 DOMAIN-SUFFIX,starship-ent.com,PROXY
 DOMAIN-SUFFIX,starsze.icu,PROXY
 DOMAIN-SUFFIX,start.com,PROXY
@@ -23610,6 +23618,7 @@ DOMAIN-SUFFIX,ustream.tv,PROXY
 DOMAIN-SUFFIX,usvimosquito.com,PROXY
 DOMAIN-SUFFIX,usvimosquitoproject.com,PROXY
 DOMAIN-SUFFIX,utdstc.com,PROXY
+DOMAIN-SUFFIX,utopia.cool,PROXY
 DOMAIN-SUFFIX,utopianpal.com,PROXY
 DOMAIN-SUFFIX,uug22.com,PROXY
 DOMAIN-SUFFIX,uug23.com,PROXY
@@ -24328,6 +24337,7 @@ DOMAIN-SUFFIX,vmwsalesrewards.com,PROXY
 DOMAIN-SUFFIX,vmwservices.com,PROXY
 DOMAIN-SUFFIX,vmwxw.com,PROXY
 DOMAIN-SUFFIX,vnanchoi.ca,PROXY
+DOMAIN-SUFFIX,vneshtbank.ru,PROXY
 DOMAIN-SUFFIX,vnet.link,PROXY
 DOMAIN-SUFFIX,vnware.net,PROXY
 DOMAIN-SUFFIX,voa.gov,PROXY
@@ -25092,6 +25102,7 @@ DOMAIN-SUFFIX,wilsoncenter.org,PROXY
 DOMAIN-SUFFIX,wimpmusic.com,PROXY
 DOMAIN-SUFFIX,windows,PROXY
 DOMAIN-SUFFIX,windows-int.net,PROXY
+DOMAIN-SUFFIX,windows-ppe.net,PROXY
 DOMAIN-SUFFIX,windows.com,PROXY
 DOMAIN-SUFFIX,windows.net,PROXY
 DOMAIN-SUFFIX,windows.nl,PROXY
@@ -26853,6 +26864,7 @@ DOMAIN,adblogger.vk.ru:@ads,PROXY
 DOMAIN,adeventtracker.spotify.com:@ads,PROXY
 DOMAIN,adfstat.yandex.ru:@ads,PROXY
 DOMAIN,adobeereg.com,PROXY
+DOMAIN,ads-api.twitter.com:@ads,PROXY
 DOMAIN,ads-gate.wildberries.ru:@ads,PROXY
 DOMAIN,ads-img.mozilla.org:@ads,PROXY
 DOMAIN,ads-integration.rustore.ru:@ads,PROXY
@@ -26942,7 +26954,6 @@ DOMAIN,courses.myecnu.org,PROXY
 DOMAIN,crl.versign.net,PROXY
 DOMAIN,databank.worldbank.org,PROXY
 DOMAIN,datarouter.apps.netherrealm.com,PROXY
-DOMAIN,dc.applicationinsights.azure.com:@telemetry,PROXY
 DOMAIN,dc.services.visualstudio.com:@telemetry,PROXY
 DOMAIN,deribit.cdn.prismic.io,PROXY
 DOMAIN,deutschewelle.h-cdn.com,PROXY
@@ -26971,7 +26982,6 @@ DOMAIN,informer.yandex.ru:@ads,PROXY
 DOMAIN,licdn.cn.cdn20.com,PROXY
 DOMAIN,link.theplatform.com,PROXY
 DOMAIN,live-patreon-marketing.pantheonsite.io,PROXY
-DOMAIN,live.applicationinsights.azure.com:@telemetry,PROXY
 DOMAIN,log.strm.yandex.ru:@ads,@telemetry,PROXY
 DOMAIN,loyalnost-adv.ozon.ru:@ads,PROXY
 DOMAIN,marketing-info.wildberries.ru:@ads,PROXY
@@ -27063,6 +27073,8 @@ DOMAIN,stats.dev.telega.info:@ads,@telemetry,PROXY
 DOMAIN,stats.rustore.ru:@ads,@telemetry,PROXY
 DOMAIN,stats.telega.info:@ads,@telemetry,PROXY
 DOMAIN,stats.vk-portal.net:@ads,@telemetry,PROXY
+DOMAIN,stats.wordpress.com:@telemetry,PROXY
+DOMAIN,stats.wp.com:@telemetry,PROXY
 DOMAIN,stdtime.gov.hk,PROXY
 DOMAIN,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,PROXY
 DOMAIN,supercell.helpshift.com,PROXY
